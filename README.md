@@ -32,7 +32,7 @@ a. Rule-based GIS Suitability Mapping
     2. Intersect known California State Conservancies (CSC) areas with VELB habitat range layer; create proposed area within CSC areas that is suitable for VELB-specific habitat management
     3. Buffer highways and remove from selected habitat area
     4. Erase currently protected areas of state from proposed habitat management range
-b.
+b. 
 c.
 ### Outputs
 
